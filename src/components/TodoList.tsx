@@ -1,12 +1,10 @@
 import React from 'react'
+import Todo from './Todo'
 
 function TodoList() {
     return (
         <div>
-            <div>
-                <input type="text" placeholder='Todo Giriniz...' />
-                <button> Oluştur</button>
-            </div>
+            <Todo />
         </div>
     )
 }
